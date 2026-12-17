@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adedeji Michael Mayowa — Cybersecurity Analyst</title>
+  <meta
+    name="description"
+    content="Cybersecurity Analyst portfolio of Adedeji Michael Mayowa featuring his professional statement, Credly verified badge, Botium Toys audit, and Network DoS NIST CSF incident report."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Simple Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Adedeji Michael Mayowa</a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="#statement">Statement</a>
+        <a href="#reports">Reports</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button type="button" class="btn btn-outline btn-sm" id="btn-print">
+        Save PDF
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero with Top Credly Badge -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="role-tag">Cybersecurity Analyst</span>
+          <h1 id="hero-name">Adedeji Michael Mayowa</h1>
+          <p class="hero-summary" id="hero-summary"></p>
+
+          <div class="hero-actions">
+            <a href="#reports" class="btn btn-primary">View My Reports</a>
+            <a href="#contact" class="btn btn-outline" id="hero-email-btn">
+              Email Me
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-badge" aria-label="Credly Verified Digital Badge">
+          <div class="credly-box">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="2f6f67e2-cad9-4cfb-9b0c-d2431a681d6a"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
+          </div>
+          <a
+            href="https://www.credly.com/badges/2f6f67e2-cad9-4cfb-9b0c-d2431a681d6a/public_url"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="verify-link"
+          >
+            Verify Badge on Credly ↗
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 1. Professional Statement -->
+    <section class="section" id="statement">
+      <div class="container narrow">
+        <h2 class="section-heading">Professional Statement</h2>
+        <div class="statement-box" id="statement-content"></div>
+      </div>
+    </section>
+
+    <!-- 2. Security Reports (Simple 2-Report Switcher) -->
+    <section class="section section-tint" id="reports">
+      <div class="container">
+        <div class="reports-top">
+          <div>
+            <h2 class="section-heading">Security Reports</h2>
+            <p class="section-sub">Select a report below to view the full documented analysis.</p>
+          </div>
+
+          <div class="report-switcher" role="tablist" aria-label="Select Security Report">
+            <button
+              type="button"
+              role="tab"
+              aria-selected="true"
+              class="switch-btn active"
+              data-report="botium"
+            >
+              1. Botium Toys Audit
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="switch-btn"
+              data-report="dos"
+            >
+              2. DoS Incident Report
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="switch-btn"
+              data-report="vuln"
+            >
+              3. Vulnerability Assessment
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="switch-btn"
+              data-report="journal"
+            >
+              4. Incident Handler's Journal
+            </button>
+          </div>
+        </div>
+
+        <!-- Report 1: Botium Toys -->
+        <article class="report-sheet" id="report-botium" data-report-panel="botium">
+          <div class="report-header">
+            <div>
+              <span class="report-kicker" id="ra-eyebrow"></span>
+              <h3 class="report-title" id="ra-title"></h3>
+              <p class="report-subtitle" id="ra-subtitle"></p>
+            </div>
+            <span class="pill-danger" id="ra-score-badge"></span>
+          </div>
+
+          <div class="summary-strip" id="ra-summary-strip"></div>
+
+          <div class="report-block">
+            <h4 class="block-heading">1. Controls Assessment Checklist</h4>
+            <div class="table-wrap" id="controls-table"></div>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">2. Compliance Checklist (PCI DSS, GDPR &amp; SOC 1/2)</h4>
+            <div class="table-wrap" id="compliance-table"></div>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">3. Recommendations for IT Manager &amp; Stakeholders</h4>
+            <ol class="simple-list" id="recommendations-list"></ol>
+          </div>
+        </article>
+
+        <!-- Report 2: Network DoS Incident -->
+        <article class="report-sheet" id="report-dos" data-report-panel="dos" hidden>
+          <div class="report-header">
+            <div>
+              <span class="report-kicker" id="ir-eyebrow"></span>
+              <h3 class="report-title" id="ir-title"></h3>
+              <p class="report-subtitle" id="ir-subtitle"></p>
+            </div>
+            <span class="pill-ok" id="ir-status-badge"></span>
+          </div>
+
+          <dl class="meta-grid" id="ir-meta-grid"></dl>
+
+          <div class="report-block">
+            <h4 class="block-heading">Executive Summary</h4>
+            <p class="prose" id="ir-summary"></p>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Real-Life Scenario Narrative</h4>
+            <div class="narrative-stack" id="ir-narrative"></div>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">NIST CSF Incident Analysis</h4>
+            <div class="csf-stack" id="ir-csf"></div>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Reflections &amp; Portfolio Notes</h4>
+            <div class="reflection-stack" id="ir-reflections"></div>
+          </div>
+        </article>
+
+        <!-- Report 3: Vulnerability Assessment Report -->
+        <article class="report-sheet" id="report-vuln" data-report-panel="vuln" hidden>
+          <div class="report-header">
+            <div>
+              <span class="report-kicker" id="vr-eyebrow"></span>
+              <h3 class="report-title" id="vr-title"></h3>
+              <p class="report-subtitle" id="vr-subtitle"></p>
+            </div>
+            <span class="pill-danger" id="vr-badge"></span>
+          </div>
+
+          <dl class="meta-grid meta-grid-4" id="vr-meta-grid"></dl>
+
+          <div class="report-block">
+            <h4 class="block-heading">System Description</h4>
+            <p class="prose" id="vr-system"></p>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Scope</h4>
+            <p class="prose" id="vr-scope"></p>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Purpose</h4>
+            <div class="statement-box">
+              <p id="vr-purpose"></p>
+            </div>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Risk Assessment</h4>
+            <div class="table-wrap" id="vr-risk-table"></div>
+            <p class="table-note" id="vr-scoring-guide"></p>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Approach</h4>
+            <p class="prose" id="vr-approach"></p>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Remediation Strategy</h4>
+            <p class="prose" id="vr-remediation"></p>
+          </div>
+        </article>
+
+        <!-- Report 4: Incident Handler's Journal -->
+        <article class="report-sheet" id="report-journal" data-report-panel="journal" hidden>
+          <div class="report-header">
+            <div>
+              <span class="report-kicker" id="jr-eyebrow"></span>
+              <h3 class="report-title" id="jr-title"></h3>
+              <p class="report-subtitle" id="jr-subtitle"></p>
+            </div>
+            <span class="pill-danger" id="jr-badge"></span>
+          </div>
+
+          <dl class="meta-grid meta-grid-4" id="jr-meta-grid"></dl>
+
+          <div class="report-block">
+            <h4 class="block-heading">Description</h4>
+            <p class="prose" id="jr-description"></p>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Tool(s) Used</h4>
+            <p class="prose" id="jr-tools"></p>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">The 5 W's Analysis</h4>
+            <div class="narrative-stack" id="jr-five-ws"></div>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Additional Notes</h4>
+            <p class="prose" id="jr-notes"></p>
+          </div>
+
+          <div class="report-block">
+            <h4 class="block-heading">Key Takeaway</h4>
+            <div class="statement-box">
+              <p id="jr-takeaway"></p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-heading">Skills &amp; Frameworks</h2>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Contact -->
+    <section class="section section-tint" id="contact">
+      <div class="container narrow contact-box">
+        <h2 class="section-heading">Contact</h2>
+        <p class="section-sub">
+          Open to entry-level Cybersecurity Analyst, IT Security Audit, and GRC opportunities.
+        </p>
+        <p class="contact-email" id="contact-email"></p>
+        <div class="contact-actions">
+          <a
+            href="mailto:adedejimayowa123@gmail.com?subject=Cybersecurity%20Analyst%20Inquiry"
+            class="btn btn-primary"
+            id="contact-mailto"
+          >
+            Open Mail App
+          </a>
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=adedejimayowa123@gmail.com&su=Cybersecurity%20Analyst%20Inquiry"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+            id="contact-gmail"
+          >
+            Compose in Gmail ↗
+          </a>
+          <button type="button" class="btn btn-outline" id="btn-copy-email">
+            Copy Email Address
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="footer-year">2026</span> Adedeji Michael Mayowa</span>
+      <a href="#top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="portfolio-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
